@@ -29,7 +29,7 @@ Nexus 3D Scene Studio generates deterministic 3D meshes from code and serves the
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/nexus-3d-scene-studio.git
+git clone https://github.com/NullAITech/nexus-3d-scene-studio.git
 cd nexus-3d-scene-studio
 python3 -m pip install -e ".[dev]"
 python3 server.py --port 8082
@@ -40,7 +40,7 @@ The workstation and REST API listen on `http://127.0.0.1:8082` by default (`--ho
 
 - **Version**: `2.6.0` (per `package.json`, `src/nexus_3d_scene_studio/__init__.py`, `mcp_server.py`)
 - **Default endpoint**: `http://127.0.0.1:8082`
-- **Dossier**: [Zoth Studio v2 entry](https://zoth.nullai.tech/tools/nexus-3d-scene-studio)
+- **Dossier**: [Zoth Studio v2 entry](https://zoth.tech/tools/nexus-3d-scene-studio)
 
 ## Architecture
 
@@ -93,7 +93,7 @@ JSON-RPC 2.0 over stdio, `protocolVersion: 2024-11-05`. Start with `nexus-3d mcp
 - `nexus_generate_fractal`, `nexus_generate_lod_pyramid`, `nexus_generate_sdf_isosurface`, `nexus_evaluate_csg_boolean`
 - `nexus_export_mesh`, `nexus_audit_mesh`, `nexus_get_diagnostics`
 
-On ZothOS v3.4.0 workstations, `nexus-3d` is on the system `PATH` and pairs with the [Zoth Studio v2 dossier](https://zoth.nullai.tech/tools/nexus-3d-scene-studio) on loopback `127.0.0.1:8082`.
+On ZothOS v3.4.0 workstations, `nexus-3d` is on the system `PATH` and pairs with the [Zoth Studio v2 dossier](https://zoth.tech/tools/nexus-3d-scene-studio) on loopback `127.0.0.1:8082`.
 
 <details>
 <summary>Repository tree</summary>
@@ -140,4 +140,4 @@ Nexus 3D Scene Studio is 100% free and open-source with zero paywalls:
 
 ## License
 
-Released under the [MIT License](LICENSE). Engineered by **Neal Frazier Tech** ([@1nc0gn30](https://github.com/1nc0gn30) • [https://github.com/1nc0gn30/nexus-3d-scene-studio](https://github.com/1nc0gn30/nexus-3d-scene-studio)) • **NullAI Platform** ([https://nullai.tech](https://nullai.tech)).
+Released under the [MIT License](LICENSE). Engineered by **Neal Frazier Tech** ([@1nc0gn30](https://github.com/1nc0gn30) • [https://github.com/NullAITech/nexus-3d-scene-studio](https://github.com/NullAITech/nexus-3d-scene-studio)) • **NullAI Platform** ([https://nullai.tech](https://nullai.tech)).
